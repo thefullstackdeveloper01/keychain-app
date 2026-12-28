@@ -1,0 +1,181 @@
+{
+  "brand": {
+    "name": "Carry Co.",
+    "tagline": "Small pieces. Big personality. Built to be carried every day."
+  },
+  "announcements": [
+    "Free shipping on orders over ₹999",
+    "Use GEN10 for 10% off your first drop",
+    "New Midnight Drop lands soon",
+    "Handmade in small batches"
+  ],
+  "drop": {
+    "name": "Midnight Drop",
+    "endsAt": "2027-01-10T23:59:00+05:30"
+  },
+  "shipping": {
+    "freeOver": 999,
+    "fee": 99,
+    "eta": "2–4 business days"
+  },
+  "promos": {
+    "GEN10": {
+      "percent": 10,
+      "label": "10% off your first drop"
+    },
+    "CARRY20": {
+      "percent": 20,
+      "label": "20% off — limited time"
+    }
+  },
+  "stats": [
+    {
+      "label": "Happy carriers",
+      "value": 12000,
+      "suffix": "+"
+    },
+    {
+      "label": "Average rating",
+      "value": 4.8,
+      "decimals": 1
+    },
+    {
+      "label": "Pieces shipped",
+      "value": 58000,
+      "suffix": "+"
+    },
+    {
+      "label": "Hours to dispatch",
+      "value": 48
+    }
+  ],
+  "values": [
+    {
+      "title": "Made to last",
+      "text": "Every piece is tested for daily abuse — drops, keys, pockets, and rain — before it reaches you."
+    },
+    {
+      "title": "Designed for drops",
+      "text": "We release small, numbered runs so your EDC stays personal and never feels mass-produced."
+    },
+    {
+      "title": "Honest materials",
+      "text": "Titanium, full-grain leather, 316 steel and hard enamel. We name every material on the spec sheet."
+    },
+    {
+      "title": "Carbon-light shipping",
+      "text": "Plastic-free packaging, consolidated dispatch and a tree planted for every order over ₹2,000."
+    }
+  ],
+  "team": [
+    {
+      "name": "Aanya Shah",
+      "role": "Founder & Design Lead",
+      "initials": "AS"
+    },
+    {
+      "name": "Rohan Mehta",
+      "role": "Materials & Making",
+      "initials": "RM"
+    },
+    {
+      "name": "Kiara Dsouza",
+      "role": "Community & Content",
+      "initials": "KD"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Priya K.",
+      "handle": "@priya.carries",
+      "rating": 5,
+      "text": "The titanium carabiner is so light I forgot I had it, until I needed it. Obsessed."
+    },
+    {
+      "name": "Dev S.",
+      "handle": "@devdrops",
+      "rating": 5,
+      "text": "The NFC keychain unlocked my office door, shared my contact in one tap, and looks clean. Worth it."
+    },
+    {
+      "name": "Meera T.",
+      "handle": "@meera.edc",
+      "rating": 4,
+      "text": "The leather loop is getting better every week. Packaging felt like unboxing a tiny gift."
+    },
+    {
+      "name": "Arjun R.",
+      "handle": "@arjun.ride",
+      "rating": 5,
+      "text": "Reflective lanyard saved me on a late cycle home. Super strong and the colour pops."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does shipping take?",
+      "a": "Orders dispatch within 48 hours and arrive in 2–4 business days across India. You'll get tracking by email the moment it leaves us."
+    },
+    {
+      "q": "Can I return or exchange a piece?",
+      "a": "Yes. Returns are free within 14 days, as long as the piece is unused and in its packaging. Exchanges for another colour are always free."
+    },
+    {
+      "q": "How do I care for leather and titanium?",
+      "a": "Wipe titanium with a soft cloth and leave the patina alone. Condition leather with a neutral balm every few months; the darker it gets, the better it looks."
+    },
+    {
+      "q": "Do the NFC keychains work with iPhone and Android?",
+      "a": "Yes. They use the NTAG216 standard, so they work with most modern iOS and Android phones. Write links or contact details with any NFC app."
+    },
+    {
+      "q": "When do Drops restock?",
+      "a": "Numbered runs don't restock. Sign up on our Contact page to hear first about the next drop and get early access."
+    }
+  ],
+  "social": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/carryco.in",
+      "handle": "carryco.in"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@carryco",
+      "handle": "@carryco"
+    },
+    {
+      "name": "Pinterest",
+      "url": "https://www.pinterest.com/carryco",
+      "handle": "carryco"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/carryco",
+      "handle": "carryco"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/carryco",
+      "handle": "carryco"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/carryco",
+      "handle": "carryco"
+    }
+  ],
+  "legal": {
+    "privacy": {
+      "title": "Privacy policy",
+      "body": "\n<h2>What we collect</h2>\n<p>Name, email, phone and delivery address when you place an order or contact us. Order and payment references. Basic device and usage data needed to keep the site secure.</p>\n<h2>Why we use it</h2>\n<p>To fulfil and deliver orders, issue GST invoices, send order updates, answer messages and, only if you opt in, send drop announcements. Card and UPI details are handled by our payment partner. We never store them.</p>\n<h2>Your rights</h2>\n<p>Under India's Digital Personal Data Protection Act, 2023 you can ask what data we hold, correct it, withdraw consent for marketing, or request deletion (subject to legal record-keeping for invoices). Write to hello@carryco.example.</p>\n<h2>Cookies</h2>\n<p>Essential cookies keep you logged in and your bag saved. We do not run advertising trackers.</p>\n<p><em>Draft policy. Have a legal adviser review before launch.</em></p>"
+    },
+    "terms": {
+      "title": "Terms of sale",
+      "body": "\n<h2>Orders and prices</h2>\n<p>Prices are in Indian rupees and include GST. An order is confirmed when payment is received, or on placement for cash on delivery. We may cancel an order if stock or pricing was entered in error, and refund you in full.</p>\n<h2>Payments</h2>\n<p>Online payments are processed by our payment partner. Cash on delivery carries a small handling fee and is available up to the stated limit. Discount codes have their own conditions and cannot be combined unless stated.</p>\n<h2>Product care</h2>\n<p>Natural leather develops a patina and colour variation is part of its character. Titanium and steel may show light surface marks in daily use.</p>\n<h2>Limitation</h2>\n<p>Our liability is limited to the price paid for the order concerned, to the extent permitted by law.</p>\n<p><em>Draft terms. Have a legal adviser review before launch.</em></p>"
+    },
+    "shipping": {
+      "title": "Shipping and returns",
+      "body": "\n<h2>Dispatch</h2>\n<p>Orders are dispatched within 48 hours on working days. Delivery across India usually takes 2 to 4 business days. Tracking arrives by email when your order ships.</p>\n<h2>Shipping fees</h2>\n<p>Free shipping on orders over ₹999 after promo discounts. Otherwise a flat ₹99 applies.</p>\n<h2>Returns</h2>\n<p>Request a return from your order page within 14 days of delivery. Items must be unused and in original packaging. Once received and checked, refunds go back to your original payment method within 7 to 10 business days.</p>\n<h2>Exchanges</h2>\n<p>Colour exchanges are free while stock lasts. Contact us with your order ID.</p>\n<p><em>Draft policy. Have a legal adviser review before launch.</em></p>"
+    }
+  }
+}

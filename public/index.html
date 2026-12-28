@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFFFF">
+  <meta name="color-scheme" content="light">
+  <!--SEO_HEAD-->
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/icon-512.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="/css/style.css" as="style">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+
+  <div class="announce" role="region" aria-label="Promotions">
+    <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap nav">
+      <a href="/" class="brand" aria-label="Carry Co. home">
+        <span class="brand-mark">CC</span><span class="brand-name">Carry<b>Co</b>.</span>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="/shop" data-link="/shop">Shop</a>
+        <a href="/about" data-link="/about">About</a>
+        <a href="/contact" data-link="/contact">Contact</a>
+        <a href="/track" data-link="/track">Track</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="/wishlist" aria-label="Wishlist" data-link="/wishlist">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+        </a>
+        <a class="icon-btn" href="/account" aria-label="My account" data-link="/account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+        </a>
+        <button class="bag-btn" id="bagBtn" type="button" aria-label="Open bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="bag-label">Bag</span>
+          <span class="count" id="bagCount" data-zero="true">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="page" tabindex="-1"><!--SSR_BODY--></main>
+
+  <nav class="mobile-tabs" aria-label="Quick navigation">
+    <a href="/" data-link="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</a>
+    <a href="/shop" data-link="/shop"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>Shop</a>
+    <button type="button" id="tabBag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Bag<span class="count" id="tabCount" data-zero="true">0</span></button>
+    <a href="/account" data-link="/account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Account</a>
+  </nav>
+
+  <div id="drawer" class="overlay drawer-overlay" hidden>
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle">
+      <header class="drawer-head">
+        <h2 id="bagTitle">Your bag</h2>
+        <button class="close" type="button" data-action="bag-close" aria-label="Close bag">✕</button>
+      </header>
+      <div id="shipBar" class="ship-bar"></div>
+      <div id="bagBody" class="bag-body"></div>
+      <div id="bagFoot" class="bag-foot"></div>
+    </aside>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="consent" class="consent" hidden>
+    <p>We use essential cookies to keep you logged in and your bag saved. We don't run ad tracking. <a href="/privacy">Privacy policy</a></p>
+    <div class="consent-actions">
+      <button class="btn btn-ghost" type="button" data-action="consent" data-value="essential">Only essentials</button>
+      <button class="btn btn-ink" type="button" data-action="consent" data-value="all">Accept</button>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <div>
+        <a href="/" class="brand"><span class="brand-mark">CC</span><span class="brand-name">Carry<b>Co</b>.</span></a>
+        <p class="muted small">Small pieces. Big personality.</p>
+        <div id="socialLinks" class="socials"><!--SOCIAL_LINKS--></div>
+      </div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="/shop">Shop</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/track">Track order</a>
+        <a href="/shipping-returns">Shipping &amp; returns</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a>
+      </nav>
+      <p class="muted small">© <span id="year"></span> Carry Co. · Prices incl. GST · Handmade in small batches</p>
+    </div>
+  </footer>
+
+  <script src="/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "Carry Co. — Everyday Carry",
+  "short_name": "Carry Co.",
+  "description": "Titanium, leather, enamel and smart keychains. Free shipping over ₹999.",
+  "lang": "en-IN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

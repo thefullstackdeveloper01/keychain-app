@@ -1,0 +1,82 @@
+[
+  {
+    "id": "kc-001", "name": "Aerospace Titanium Carabiner", "tagline": "Light enough to forget. Strong enough to trust.",
+    "category": "Metal & Titanium", "price": 2499, "compareAt": 2999, "currency": "₹", "badge": "Best Seller",
+    "rating": 4.9, "reviews": 1284, "stock": 3, "isNew": false,
+    "description": "Dummy copy: CNC-machined from Grade 5 titanium and bead-blasted for a soft, fingerprint-resistant finish. The gated spring clip opens with one thumb and holds up to 40 kg.",
+    "specifications": { "material": "Grade 5 Titanium", "dimensions": "85 × 32 mm", "weight": "18 g", "mechanism": "Gated spring clip", "finish": "Bead-blasted" },
+    "highlights": ["40% lighter than steel", "One-thumb gate operation", "Rated to 40 kg", "Corrosion-proof for daily wear"],
+    "colors": [ { "name": "Graphite", "hex": "#3A3D44" }, { "name": "Raw Titanium", "hex": "#A7A9AC" }, { "name": "Bronze", "hex": "#8C5A2B" } ],
+    "images": ["/media/kc-001/1", "/media/kc-001/2", "/media/kc-001/3"]
+  },
+  {
+    "id": "kc-002", "name": "Hand-Stitched Leather Loop", "tagline": "Gets better every time you grab it.",
+    "category": "Leather", "price": 1299, "currency": "₹", "badge": "New Drop",
+    "rating": 4.7, "reviews": 642, "stock": 12, "isNew": true,
+    "description": "Dummy copy: cut from vegetable-tanned full-grain hide and saddle-stitched with waxed linen. Each loop darkens and softens over time, developing a patina that is only yours.",
+    "specifications": { "material": "Full-grain vegetable-tanned leather", "dimensions": "110 × 25 mm", "weight": "12 g", "mechanism": "Split ring (30 mm)", "finish": "Hand-burnished edges" },
+    "highlights": ["Vegetable-tanned full-grain hide", "Saddle-stitched with waxed linen", "Natural patina over time", "Fits a standard split ring"],
+    "colors": [ { "name": "Cognac", "hex": "#8B4A24" }, { "name": "Espresso", "hex": "#3B2416" }, { "name": "Tan", "hex": "#C69C6D" } ],
+    "images": ["/media/kc-002/1", "/media/kc-002/2", "/media/kc-002/3"]
+  },
+  {
+    "id": "kc-003", "name": "Brass Quick-Release Organizer", "tagline": "Your keys, in order. Always within reach.",
+    "category": "Metal & Titanium", "price": 3299, "currency": "₹", "badge": "Limited",
+    "rating": 4.8, "reviews": 318, "stock": 5, "isNew": false,
+    "description": "Dummy copy: a solid brass body with a hidden quick-release hinge that lets you detach or reattach any key in seconds. The brushed finish warms up with every touch.",
+    "specifications": { "material": "Solid brass (C360)", "dimensions": "70 × 40 × 12 mm", "weight": "46 g", "mechanism": "Quick-release hinge", "finish": "Brushed champagne" },
+    "highlights": ["Solid brass with hidden hinge", "Detach any key in seconds", "Holds up to 8 keys", "Numbered run of 500"],
+    "colors": [ { "name": "Champagne", "hex": "#D9B26F" }, { "name": "Antique", "hex": "#7A5C2E" } ],
+    "images": ["/media/kc-003/1", "/media/kc-003/2", "/media/kc-003/3"]
+  },
+  {
+    "id": "kc-004", "name": "Midnight Koi Enamel Charm", "tagline": "Hand-poured art that fits in your pocket.",
+    "category": "Enamel & Art", "price": 899, "currency": "₹", "badge": null,
+    "rating": 4.6, "reviews": 207, "stock": 24, "isNew": false,
+    "description": "Dummy copy: a hand-poured soft-enamel collectible with a recessed koi design and gold-plated edges. Artist-signed and numbered, it pairs with any keyring or bag strap.",
+    "specifications": { "material": "Zinc alloy, soft enamel, gold plate", "dimensions": "38 × 30 mm", "weight": "14 g", "mechanism": "Lobster clasp", "finish": "Gold-plated edge" },
+    "highlights": ["Hand-poured soft enamel", "Artist-signed and numbered", "Recessed gold edges", "Nickel-free clasp"],
+    "colors": [ { "name": "Midnight", "hex": "#1B2A41" }, { "name": "Coral", "hex": "#FF5E5B" } ],
+    "images": ["/media/kc-004/1", "/media/kc-004/2", "/media/kc-004/3"]
+  },
+  {
+    "id": "kc-005", "name": "Reflective Paracord Lanyard", "tagline": "Stay visible on the late-night walk home.",
+    "category": "Smart & Utility", "price": 699, "currency": "₹", "badge": "Trending",
+    "rating": 4.8, "reviews": 911, "stock": 40, "isNew": false,
+    "description": "Dummy copy: woven from 550 paracord around a reflective core that lights up under headlights. The breakaway buckle releases under strain, and the cord holds a full key set without sagging.",
+    "specifications": { "material": "550 paracord, reflective core", "dimensions": "45 cm", "weight": "9 g", "mechanism": "Breakaway buckle", "finish": "Matte weave" },
+    "highlights": ["Reflective core for low-light visibility", "Breakaway buckle for safety", "Holds a full key set", "Water-resistant weave"],
+    "colors": [ { "name": "Black Reflective", "hex": "#111318" }, { "name": "Olive", "hex": "#4B5A36" }, { "name": "Signal Orange", "hex": "#E0622B" } ],
+    "images": ["/media/kc-005/1", "/media/kc-005/2", "/media/kc-005/3"]
+  },
+  {
+    "id": "kc-006", "name": "NFC Smart Keychain", "tagline": "Tap to unlock, share, or find your stuff.",
+    "category": "Smart & Utility", "price": 1899, "compareAt": 2199, "currency": "₹", "badge": "New Drop",
+    "rating": 4.7, "reviews": 486, "stock": 9, "isNew": true,
+    "description": "Dummy copy: an NTAG216 tag encased in anodized aluminium. Program it to open a link, share your contact, or pair with an app that helps you locate lost keys.",
+    "specifications": { "material": "Anodized aluminium, NTAG216 chip", "dimensions": "40 × 12 mm", "weight": "11 g", "mechanism": "Split ring (25 mm)", "finish": "Anodized matte" },
+    "highlights": ["NTAG216 with 888 bytes", "Works with iOS and Android", "IP67 water-resistant", "Rewritable up to 100,000 times"],
+    "colors": [ { "name": "Matte Black", "hex": "#1E1E1E" }, { "name": "Sky Blue", "hex": "#4A8FD1" }, { "name": "Champagne", "hex": "#F5C451" } ],
+    "images": ["/media/kc-006/1", "/media/kc-006/2", "/media/kc-006/3"]
+  },
+  {
+    "id": "kc-007", "name": "Gunmetal Bottle-Opener Keyring", "tagline": "Every keyring needs a little edge.",
+    "category": "Metal & Titanium", "price": 1199, "currency": "₹", "badge": null,
+    "rating": 4.5, "reviews": 173, "stock": 16, "isNew": false,
+    "description": "Dummy copy: 316 stainless steel with a precision-cut bottle-opener blade and a tapered profile that slips into slim pockets. Solid in the hand, light enough to forget until you need it.",
+    "specifications": { "material": "316 stainless steel", "dimensions": "62 × 28 × 4 mm", "weight": "24 g", "mechanism": "Split ring (28 mm)", "finish": "Gunmetal PVD" },
+    "highlights": ["316 stainless steel", "Precision-cut opener", "Scratch-resistant PVD coat", "Slim tapered profile"],
+    "colors": [ { "name": "Gunmetal", "hex": "#4B4F57" }, { "name": "Polished Steel", "hex": "#C4C8CF" } ],
+    "images": ["/media/kc-007/1", "/media/kc-007/2", "/media/kc-007/3"]
+  },
+  {
+    "id": "kc-008", "name": "Sunset Compass Pin Charm", "tagline": "A little navigation for every journey.",
+    "category": "Enamel & Art", "price": 749, "currency": "₹", "badge": "Best Seller",
+    "rating": 4.9, "reviews": 769, "stock": 7, "isNew": false,
+    "description": "Dummy copy: a miniature compass in layered hard enamel with a sunset gradient and fine gold linework. Built for travellers, it doubles as a conversation starter on bags and keyrings.",
+    "specifications": { "material": "Brass base, hard enamel, gold plate", "dimensions": "35 mm diameter", "weight": "10 g", "mechanism": "Jump ring", "finish": "Hard enamel with gold line" },
+    "highlights": ["Layered hard enamel", "Gold-plated linework", "Works as a bag or pin charm", "Ships in a gift tin"],
+    "colors": [ { "name": "Sunset", "hex": "#F08A4B" }, { "name": "Dusk", "hex": "#6B4C9A" } ],
+    "images": ["/media/kc-008/1", "/media/kc-008/2", "/media/kc-008/3"]
+  }
+]
